@@ -1,0 +1,2 @@
+webReplicas: 2
+maxReplicas: 6
